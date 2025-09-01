@@ -1,0 +1,266 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{B2E6431C-6E1D-428B-950B-FB45F055131F}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>gra_slova</RootNamespace>
+    <AssemblyName>gra slova</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="exit.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="exit.Designer.cs">
+      <DependentUpon>exit.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_menu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_menu.Designer.cs">
+      <DependentUpon>Form_menu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_rules.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_rules.Designer.cs">
+      <DependentUpon>Form_rules.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_words.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_words.Designer.cs">
+      <DependentUpon>Form_words.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form_result.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form_result.Designer.cs">
+      <DependentUpon>Form_result.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MusicPlayer.cs" />
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="WordSelector.cs" />
+    <Compile Include="WrongWord.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="WrongWord.Designer.cs">
+      <DependentUpon>WrongWord.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="exit.resx">
+      <DependentUpon>exit.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_menu.resx">
+      <DependentUpon>Form_menu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_rules.resx">
+      <DependentUpon>Form_rules.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_words.resx">
+      <DependentUpon>Form_words.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_result.resx">
+      <DependentUpon>Form_result.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form_result.uk.resx">
+      <DependentUpon>Form_result.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <SubType>Designer</SubType>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="WrongWord.resx">
+      <DependentUpon>WrongWord.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\вулиця фон.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\правила фон.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\правила фон1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\правила фон2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\закрити.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\закрити.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\4букви.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\игра.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\GOLUB1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\закрити1.bmp" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\закрити1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\закрити1.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\закрити2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\GOLUB2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\GOLUB3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\GOLUB4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\GOLUB5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\GOLUB6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\golubFly1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\golubFly2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\golubClip1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\golubClip2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\golubWin1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\golubWin2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\golubWin3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\golubExit1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\golubExit2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\golubWW.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\golubNono1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\golubNono2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\golubRule1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\golubRule2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\golubRule3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\golubDom1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\golubDom2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wordle1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\wordle2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rules1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rules2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rules3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rules4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rules5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rules6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\rules7.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

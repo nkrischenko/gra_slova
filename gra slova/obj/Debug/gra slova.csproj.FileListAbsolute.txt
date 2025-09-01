@@ -1,0 +1,19 @@
+C:\Users\nasty\Desktop\КОЛЕДЖ!!\3 КУРС\2 семестр\Курсова робота\Програма\gra slova\gra slova\bin\Debug\gra slova.exe.config
+C:\Users\nasty\Desktop\КОЛЕДЖ!!\3 КУРС\2 семестр\Курсова робота\Програма\gra slova\gra slova\bin\Debug\gra slova.exe
+C:\Users\nasty\Desktop\КОЛЕДЖ!!\3 КУРС\2 семестр\Курсова робота\Програма\gra slova\gra slova\bin\Debug\gra slova.pdb
+C:\Users\nasty\Desktop\КОЛЕДЖ!!\3 КУРС\2 семестр\Курсова робота\Програма\gra slova\gra slova\bin\Debug\uk\gra slova.resources.dll
+C:\Users\nasty\Desktop\КОЛЕДЖ!!\3 КУРС\2 семестр\Курсова робота\Програма\gra slova\gra slova\obj\Debug\gra slova.csproj.AssemblyReference.cache
+C:\Users\nasty\Desktop\КОЛЕДЖ!!\3 КУРС\2 семестр\Курсова робота\Програма\gra slova\gra slova\obj\Debug\gra slova.csproj.SuggestedBindingRedirects.cache
+C:\Users\nasty\Desktop\КОЛЕДЖ!!\3 КУРС\2 семестр\Курсова робота\Програма\gra slova\gra slova\obj\Debug\gra_slova.Form_exit.resources
+C:\Users\nasty\Desktop\КОЛЕДЖ!!\3 КУРС\2 семестр\Курсова робота\Програма\gra slova\gra slova\obj\Debug\gra_slova.Form_menu.resources
+C:\Users\nasty\Desktop\КОЛЕДЖ!!\3 КУРС\2 семестр\Курсова робота\Програма\gra slova\gra slova\obj\Debug\gra_slova.Form_rules.resources
+C:\Users\nasty\Desktop\КОЛЕДЖ!!\3 КУРС\2 семестр\Курсова робота\Програма\gra slova\gra slova\obj\Debug\gra_slova.Form_words.resources
+C:\Users\nasty\Desktop\КОЛЕДЖ!!\3 КУРС\2 семестр\Курсова робота\Програма\gra slova\gra slova\obj\Debug\gra_slova.Form_result.resources
+C:\Users\nasty\Desktop\КОЛЕДЖ!!\3 КУРС\2 семестр\Курсова робота\Програма\gra slova\gra slova\obj\Debug\gra_slova.Properties.Resources.resources
+C:\Users\nasty\Desktop\КОЛЕДЖ!!\3 КУРС\2 семестр\Курсова робота\Програма\gra slova\gra slova\obj\Debug\gra_slova.Form_WrongWord.resources
+C:\Users\nasty\Desktop\КОЛЕДЖ!!\3 КУРС\2 семестр\Курсова робота\Програма\gra slova\gra slova\obj\Debug\gra_slova.Form_result.uk.resources
+C:\Users\nasty\Desktop\КОЛЕДЖ!!\3 КУРС\2 семестр\Курсова робота\Програма\gra slova\gra slova\obj\Debug\gra slova.csproj.GenerateResource.cache
+C:\Users\nasty\Desktop\КОЛЕДЖ!!\3 КУРС\2 семестр\Курсова робота\Програма\gra slova\gra slova\obj\Debug\gra slova.csproj.CoreCompileInputs.cache
+C:\Users\nasty\Desktop\КОЛЕДЖ!!\3 КУРС\2 семестр\Курсова робота\Програма\gra slova\gra slova\obj\Debug\uk\gra slova.resources.dll
+C:\Users\nasty\Desktop\КОЛЕДЖ!!\3 КУРС\2 семестр\Курсова робота\Програма\gra slova\gra slova\obj\Debug\gra slova.exe
+C:\Users\nasty\Desktop\КОЛЕДЖ!!\3 КУРС\2 семестр\Курсова робота\Програма\gra slova\gra slova\obj\Debug\gra slova.pdb
